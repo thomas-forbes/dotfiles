@@ -25,7 +25,7 @@ chsh -s /opt/homebrew/bin/fish
 ```
 
 ```fish
-# programs
+# packages
 set HB_PKGS go
 set -a HB_PKGS gh
 set -a HB_PKGS lazygit
@@ -38,39 +38,46 @@ set -a HB_PKGS yadm
 set -a HB_PKGS rustup
 set -a HB_PKGS neovim
 set -a HB_PKGS zoxide
-set -a HB_PKGS 1password-cli
 
 brew install $HB_PKGS
 
 # apps
 set HB_CASKS zed
-set -a HB_CASKS cursor
 set -a HB_CASKS helium-browser
 set -a HB_CASKS raycast
 set -a HB_CASKS beeper
-set -a HB_CASKS yaak
+set -a HB_CASKS slack
+set -a HB_CASKS amp-app
+set -a HB_CASKS grok-bot
 set -a HB_CASKS boop
 set -a HB_CASKS keyboardcleantool
 set -a HB_CASKS ghostty
-set -a HB_CASKS tableplus
 set -a HB_CASKS 1password
+set -a HB_CASKS 1password-cli
 set -a HB_CASKS karabiner-elements
 set -a HB_CASKS spotify
 set -a HB_CASKS iina
-set -a HB_CASKS bettercmdtab
+# utils
+set -a HB_CASKS handy
+set -a HB_CASKS instant-space-switcher
+set -a HB_CASKS rectangle
+set -a HB_CASKS shottr
+# fonts
+set -a HB_CASKS font-comic-shanns-mono-nerd-font
+
+
+brew install --cask $HB_CASKS
+```
+
+### Optional
+
+```fish
+set -a HB_CASKS tableplus
+set -a HB_CASKS yaak
+set -a HB_CASKS highball
 set -a HB_CASKS steam
 set -a HB_CASKS selfcontrol
 set -a HB_CASKS hammerspoon
-set -a HB_CASKS sikarugir
-# utils
-set -a HB_CASKS rectangle
-set -a HB_CASKS jordanbaird-ice
-set -a HB_CASKS shottr
-# fonts
-set -a HB_CASKS font-zed-mono
-set -a HB_CASKS font-agave
-
-brew install --cask $HB_CASKS
 ```
 
 ## Cargo
