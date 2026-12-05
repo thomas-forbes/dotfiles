@@ -88,3 +88,9 @@ set -a CARGO_PKGS tokei
 
 cargo install $CARGO_PKGS
 ```
+
+## Yadm
+
+```fish
+yadm clone https://github.com/thomas-forbes/dotfiles.git
+```
