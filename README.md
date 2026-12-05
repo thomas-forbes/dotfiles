@@ -59,7 +59,7 @@ set -a HB_CASKS spotify
 set -a HB_CASKS iina
 # utils
 set -a HB_CASKS handy
-set -a HB_CASKS instant-space-switcher
+set -a HB_CASKS jurplel/tap/instant-space-switcher
 set -a HB_CASKS rectangle
 set -a HB_CASKS shottr
 # fonts
